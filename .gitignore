@@ -1,0 +1,18 @@
+# OS junk
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Node / Angular
+node_modules/
+dist/
+build/
+
+# Env
+.env
+
+dist/
+.dist/
+
